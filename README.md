@@ -27,7 +27,7 @@ YouTube-Clone/
 
 ⚡ Installation & Setup
 Clone the repository
-git clone https://github.com/your-username/youtube-clone.git
+git clone(https://github.com/Sahil-Rathod-0306/Youtube-Clone.git)
 cd youtube-clone
 
 Install dependencies
